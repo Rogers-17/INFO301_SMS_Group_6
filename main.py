@@ -1,6 +1,13 @@
+from models import Functions
+from manager import SchoolManager
+
+utils_functions = Functions()
+schoolmanager = SchoolManager()
+
+
 
 def main():
-    # load_data()
+    utils_functions.load_data()
     while True:
         print("\n==============================")
         print("  SCHOOL MANAGEMENT SYSTEM")
@@ -17,9 +24,9 @@ def main():
         main_choice = input("Select an option (1-8): ")
 
         if main_choice == "1":
-            print("Feature coming soon or invalid input.")
+            schoolmanager.student_management()
         elif main_choice == "2":
-            print("Feature coming soon or invalid input.")
+            schoolmanager.teacher_management()
         elif main_choice == "2":
             print("Feature coming soon or invalid input.")
         elif main_choice == "5":
@@ -28,7 +35,7 @@ def main():
             print("Feature coming soon or invalid input.")
         elif main_choice == "8":
             print("Exiting and saving data...")
-            # save_data()
+            utils_functions.save_data()
             break
         else:
             print("Feature coming soon or invalid input.")
