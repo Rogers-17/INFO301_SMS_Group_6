@@ -5,7 +5,6 @@ utils_functions = Functions()
 schoolmanager = SchoolManager()
 
 
-
 def main():
     utils_functions.load_data()
     while True:
@@ -27,18 +26,22 @@ def main():
             schoolmanager.student_management()
         elif main_choice == "2":
             schoolmanager.teacher_management()
-        elif main_choice == "2":
-            print("Feature coming soon or invalid input.")
+        elif main_choice == "3":
+            schoolmanager.subject_management()
+        elif main_choice == "4":
+            schoolmanager.grade_management()
         elif main_choice == "5":
-            print("Feature coming soon or invalid input.")
+            schoolmanager.enrollment_management()
+        elif main_choice == "6":
+            schoolmanager.score_management()
         elif main_choice == "7":
-            print("Feature coming soon or invalid input.")
+            schoolmanager.reports_summary()
         elif main_choice == "8":
             print("Exiting and saving data...")
             utils_functions.save_data()
             break
         else:
-            print("Feature coming soon or invalid input.")
+            print("Invalid input.")
 
 if __name__ == "__main__":
     main()

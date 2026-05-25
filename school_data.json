@@ -1,0 +1,17 @@
+{
+    "students": [
+        {
+            "ID": "9646",
+            "Name": "Mohammed N Rogers",
+            "Grade": "12",
+            "DOB": "10-17-2006",
+            "Gender": "Male",
+            "Phone": "0779268242"
+        }
+    ],
+    "teachers": [],
+    "subjects": [],
+    "grades": [],
+    "enrollments": [],
+    "scores": []
+}

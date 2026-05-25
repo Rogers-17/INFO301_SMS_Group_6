@@ -1,7 +1,4 @@
-
 from models import Functions
-
-
 utils_funcs = Functions()
 
 class SchoolManager():
@@ -39,6 +36,7 @@ class SchoolManager():
             print("Record updated.")
 
     def teacher_management(self):
+        
         print("\n--- Teacher Management ---")
         print("1. Add Teacher\n2. View All\n3. Search by ID\n4. Delete Teacher")
         choice = input("Select: ")
@@ -77,5 +75,49 @@ class SchoolManager():
             utils_funcs.save_data()
             print("Record updated.")
 
-
-
+    def enrollment_management(self):
+        print("\n--- Enrollment System ---")
+        s_id = utils_funcs.get_numeric_input("Enter Student ID: ")
+        grade_name = utils_funcs.get_non_empty("Enter Grade to enroll in: ")
+        
+        # Prevent duplicate enrollment
+        if any(e['ID'] == s_id and e['Grade'] == grade_name for e in utils_funcs.data["enrollments"]):
+            print("Student is already enrolled in this grade.")
+        else:
+            utils_funcs.data["enrollments"].append({"ID": s_id, "Grade": grade_name})
+            utils_funcs.save_data()
+            print("Enrollment successful.")
+        
+    def reports_summary(self):
+        print("\n--- Reports and Summaries ---")
+        print(f"Total Students: {len(utils_funcs.data['students'])}")
+        print(f"Total Teachers: {len(utils_funcs.data['teachers'])}")
+        print(f"Total Subjects: {len(utils_funcs.data['subjects'])}")
+        
+        grade_filter = input("Enter Grade to list students (or enter to skip): ")
+        if grade_filter:
+            print(f"Students in {grade_filter}:")
+            for s in utils_funcs.data["students"]:
+                if s['Grade'].lower() == grade_filter.lower():
+                    print(f"- {s['Name']} (ID: {s['ID']})")
+        
+    def subject_management(self):
+        print("\n--- Subject Management ---")
+        print("1. Add Subject\n2. View All\n3. Assign to Grade")
+        choice = input("Select: ")
+        print(choice)
+        ## dummy codes
+    
+    def grade_management(self):
+        print("\n--- Grade Management ---")
+        print("1. Add Grade\n2. View All\n3. Update Grade\n4. Delete Grade")
+        choice = input("Select: ")
+        print(choice)
+        ## dummy codes
+    
+    def score_management(self):
+        print("\n--- Score Management ---")
+        print("1. View All Scores\n2. View Specific Student Score\n3. View all scores for a teacher")
+        choice = input("Select: ")
+        print(choice)
+        ## dummy codes
