@@ -9,7 +9,17 @@
             "Phone": "0779268242"
         }
     ],
-    "teachers": [],
+    "teachers": [
+        {
+            "ID": "9000",
+            "Name": "Emmanuel G Dolokelen",
+            "Qualification": "MSC",
+            "Subjects": "Programming",
+            "DOB": "09-09-09",
+            "Gender": "Male",
+            "Phone": "0889909890"
+        }
+    ],
     "subjects": [],
     "grades": [],
     "enrollments": [],
