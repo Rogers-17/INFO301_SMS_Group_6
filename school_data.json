@@ -22,6 +22,11 @@
     ],
     "subjects": [],
     "grades": [],
-    "enrollments": [],
+    "enrollments": [
+        {
+            "ID": "9646",
+            "Grade": "12"
+        }
+    ],
     "scores": []
 }
