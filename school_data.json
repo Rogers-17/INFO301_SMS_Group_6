@@ -3,10 +3,26 @@
         {
             "ID": "9646",
             "Name": "Mohammed N Rogers",
-            "Grade": "12",
-            "DOB": "10-17-2006",
+            "Grade": "Grade 12",
+            "DOB": "09-09-09",
             "Gender": "Male",
-            "Phone": "0779268242"
+            "Phone": "099898989"
+        },
+        {
+            "ID": "9148",
+            "Name": "Stephen D George",
+            "Grade": "Grade 12",
+            "DOB": "09-09-09",
+            "Gender": "Male",
+            "Phone": "0778989900"
+        },
+        {
+            "ID": "9721",
+            "Name": "Princess Siakor",
+            "Grade": "Grade 11",
+            "DOB": "08-08-08",
+            "Gender": "Female",
+            "Phone": "0789898989"
         }
     ],
     "teachers": [
@@ -17,16 +33,75 @@
             "Subjects": "Programming",
             "DOB": "09-09-09",
             "Gender": "Male",
-            "Phone": "0889909890"
+            "Phone": "0889909890",
+            "Grades": [
+                "Grade 12"
+            ]
         }
     ],
-    "subjects": [],
-    "grades": [],
+    "subjects": [
+        {
+            "Name": "Programming",
+            "Grades": [
+                "Grade 10",
+                "Grade 11",
+                "Grade 12"
+            ]
+        },
+        {
+            "Name": "Mathematics",
+            "Grades": [
+                "Grade 12",
+                "Grade 11",
+                "Grade 10"
+            ]
+        },
+        {
+            "Name": "Physics",
+            "Grades": [
+                "Grade 12"
+            ]
+        }
+    ],
+    "grades": [
+        {
+            "Name": "Grade 10"
+        },
+        {
+            "Name": "Grade 11"
+        },
+        {
+            "Name": "Grade 12"
+        }
+    ],
     "enrollments": [
         {
             "ID": "9646",
-            "Grade": "12"
+            "Grade": "Grade 12"
+        },
+        {
+            "ID": "9148",
+            "Grade": "Grade 12"
         }
     ],
-    "scores": []
+    "scores": [
+        {
+            "ID": "9646",
+            "Subject": "Programming",
+            "Score": "90",
+            "Teacher": "9000"
+        },
+        {
+            "ID": "9148",
+            "Subject": "Programming",
+            "Score": "90",
+            "Teacher": "9000"
+        },
+        {
+            "ID": "9646",
+            "Subject": "Physics",
+            "Score": "99",
+            "Teacher": "9000"
+        }
+    ]
 }
